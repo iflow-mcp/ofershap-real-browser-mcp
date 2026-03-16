@@ -1,11 +1,11 @@
 {
-  "name": "real-browser-mcp",
+  "name": "@iflow-mcp/ofershap-real-browser-mcp",
   "mcpName": "io.github.ofershap/real-browser",
   "version": "1.2.1",
   "description": "MCP server + Chrome extension that gives AI agents control of your real browser with existing sessions and logins",
   "type": "module",
   "bin": {
-    "real-browser-mcp": "mcp-server/dist/index.js"
+    "iflow-mcp_ofershap-real-browser-mcp": "mcp-server/dist/index.js"
   },
   "main": "mcp-server/dist/index.js",
   "scripts": {
